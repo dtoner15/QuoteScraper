@@ -1,0 +1,12 @@
+
+__pycache__/
+*.pyc
+
+#Ignore all the extra venv files
+venv/
+.venv/
+env/
+
+# Ignore OS-specific junk
+.DS_Store
+Thumbs.db
